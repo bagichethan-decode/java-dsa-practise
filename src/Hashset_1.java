@@ -21,10 +21,10 @@ public class Hashset_1 {
 
         System.out.println(set);
 
-        // Size
+        //Size
         System.out.println(set.size());
 
-        // Loop
+        //Loop
         for (int num : set) {
             System.out.println(num);
         }
